@@ -9,7 +9,7 @@ I've worked with software companies in Lalitpur (Margintop Solutions and Probits
 
 I work solo, on purpose. When you hire me, you talk to the person writing your code: no account managers, no hand-offs. Available for freelance work worldwide.
 
-**[Portfolio](https://developer-portfolio.jagatgurung30.workers.dev)** · [sushankgurung2002@gmail.com](mailto:sushankgurung2002@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sushank-gurung/)
+**[Portfolio](https://developer-portfolio.sushankgurung2002.workers.dev)** · [sushankgurung2002@gmail.com](mailto:sushankgurung2002@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sushank-gurung/)
 
 <table>
 <tr>
